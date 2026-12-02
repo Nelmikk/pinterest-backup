@@ -1,7 +1,7 @@
 
 # Pinterest-Backup
 
-**[Русский]() | English**
+**[Русский](https://github.com/Nelmikk/pinterest-backup/blob/main/README_ru.md) | English**
 
 A script for downloading content from public boards on [Pinterest](https://pinterest.com/).
 
