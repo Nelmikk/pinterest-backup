@@ -1,7 +1,7 @@
 
 # Pinterest-Backup
 
-**Русский | [English](https://github.com/Nelmikk/pinterest-backup/edit/main/README.md)**
+**Русский | [English](https://github.com/Nelmikk/pinterest-backup/blob/main/README.md)**
 
 Скрипт для скачивания контента с открытых досок с [Pinterest'а](https://pinterest.com/).
 
